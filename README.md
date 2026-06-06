@@ -64,7 +64,7 @@ medical-app/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/medical-cost-prediction.git
+git clone https://github.com/inbarasanjpcse2023-stack/medical-cost-prediction.git
 cd medical-cost-prediction
 ```
 
